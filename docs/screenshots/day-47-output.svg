@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="196" viewBox="0 0 920 196" role="img" aria-label="Day 47 - Idempotent CSV importer, actual test output">
+<style>.cmd{font:600 15px ui-monospace,Menlo,Consolas,monospace;fill:#7ee787}.out{font:15px ui-monospace,Menlo,Consolas,monospace;fill:#e6edf3}.t{font:600 16px system-ui,sans-serif;fill:#f0f6fc}</style>
+<rect width="920" height="196" rx="12" fill="#0d1117"/>
+<circle cx="24" cy="24" r="6" fill="#ff5f57"/><circle cx="44" cy="24" r="6" fill="#febc2e"/><circle cx="64" cy="24" r="6" fill="#28c840"/>
+<text x="84" y="30" class="t">Day 47 - Idempotent CSV importer, actual test output</text>
+<text x="24" y="56" class="cmd">$ python3 -m unittest test_importer</text><text x="24" y="78" class="out">....</text><text x="24" y="100" class="out">----------------------------------------------------------------------</text><text x="24" y="122" class="out">Ran 4 tests in 0.006s</text><text x="24" y="144" class="out"></text><text x="24" y="166" class="out">OK</text>
+</svg>
