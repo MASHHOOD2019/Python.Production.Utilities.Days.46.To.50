@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="291" viewBox="0 0 980 291"><rect width="980" height="291" rx="10" fill="#0b1020"/><circle cx="22" cy="20" r="6" fill="#ff5f57"/><circle cx="44" cy="20" r="6" fill="#febc2e"/><circle cx="66" cy="20" r="6" fill="#28c840"/><text x="88" y="25" fill="#8b9bb4" font-family="monospace" font-size="13">Day 49 actual test output - Python.Production.Utilities.Days.46.To.50</text><text x="18" y="58" fill="#d6deeb" font-family="monospace" font-size="13">test_contains_is_case_insensitive (test_eval_gate.EvalGateTests.test_contains_is_case_insensitive) ... ok</text>
+<text x="18" y="77" fill="#d6deeb" font-family="monospace" font-size="13">test_gate_catches_category_collapse_and_regression (test_eval_gate.EvalGateTests.test_gate_catches_category_co</text>
+<text x="18" y="96" fill="#d6deeb" font-family="monospace" font-size="13">  llapse_and_regression) ... ok</text>
+<text x="18" y="115" fill="#d6deeb" font-family="monospace" font-size="13">test_gate_catches_missing_category (test_eval_gate.EvalGateTests.test_gate_catches_missing_category) ... ok</text>
+<text x="18" y="134" fill="#d6deeb" font-family="monospace" font-size="13">test_gate_passes_identical_run (test_eval_gate.EvalGateTests.test_gate_passes_identical_run) ... ok</text>
+<text x="18" y="153" fill="#d6deeb" font-family="monospace" font-size="13">test_good_answers_pass_everything (test_eval_gate.EvalGateTests.test_good_answers_pass_everything) ... ok</text>
+<text x="18" y="172" fill="#d6deeb" font-family="monospace" font-size="13">test_missing_and_wrong_type_fields_fail_cleanly (test_eval_gate.EvalGateTests.test_missing_and_wrong_type_fiel</text>
+<text x="18" y="191" fill="#d6deeb" font-family="monospace" font-size="13">  ds_fail_cleanly) ... ok</text>
+<text x="18" y="210" fill="#d6deeb" font-family="monospace" font-size="13">test_numeric_tolerance_boundary (test_eval_gate.EvalGateTests.test_numeric_tolerance_boundary) ... ok</text>
+<text x="18" y="229" fill="#d6deeb" font-family="monospace" font-size="13">test_validation (test_eval_gate.EvalGateTests.test_validation) ... ok</text>
+<text x="18" y="248" fill="#d6deeb" font-family="monospace" font-size="13">----------------------------------------------------------------------</text>
+<text x="18" y="267" fill="#d6deeb" font-family="monospace" font-size="13">Ran 8 tests in 0.001s</text>
+<text x="18" y="286" fill="#d6deeb" font-family="monospace" font-size="13">OK</text></svg>
